@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "@orderloop/contracts": "workspace:*",
-    "bullmq": "^6.3.16",
+    "bullmq": "^6.7.10",
     "ioredis": "^5.0.0",
     "@orderloop/catalog": "workspace:*",
     "@orderloop/db": "workspace:*",
@@ -21,11 +21,11 @@
     "@orderloop/automation": "workspace:*",
     "@orderloop/domain": "workspace:*",
     "@orderloop/observability": "workspace:*",
-    "nodemailer": "^10.1.6"
+    "nodemailer": "^10.6.1"
   },
   "devDependencies": {
     "@orderloop/config": "workspace:*",
-    "@types/node": "^22.0.0",
+    "@types/node": "^22.20.7",
     "eslint": "^10.0.0",
     "vitest": "^3.0.0"
   },
